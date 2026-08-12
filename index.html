@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Offline copy for bettingraja" />
+  <meta name="keywords" content="bettingraja, offline, mirror" />
+  <title>bettingraja - Local index</title>
+
+  <!-- Redirect to local file after a short delay (change path if needed) -->
+  <meta http-equiv="refresh" content="5; url=./www.bettingraja.com/m/home.html" />
+
+  <style>
+    :root{
+      --max-width:1100px;
+      --accent:#99c;
+      --muted:#e9e9f2;
+      --bg:#f2f4fb;
+      --text:#1b2430;
+    }
+
+    html,body{height:100%; margin:0; font-family: "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif; color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;}
+
+    .container{
+      max-width:var(--max-width);
+      margin:18px auto;
+      padding:18px;
+      box-sizing:border-box;
+    }
+
+    header{
+      background:#000;
+      color:#fff;
+      padding:8px 12px;
+      font-weight:700;
+      border-radius:6px;
+      text-align:center;
+    }
+
+    main{
+      margin-top:16px;
+      background:linear-gradient(#e9eef8, #eef0f8);
+      border-radius:8px;
+      overflow:hidden;
+      position:relative;
+      padding:28px;
+      box-shadow:0 6px 18px rgba(10,20,40,0.06);
+      min-height:220px;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      align-items:stretch;
+    }
+
+    /* decorative background (use backblue.svg in same folder) */
+    .hero{
+      position:absolute;
+      top:0; right:0;
+      width:45%;
+      height:100%;
+      background-image: url("backblue.svg");
+      background-repeat:no-repeat;
+      background-position: top right;
+      background-size: contain;
+      pointer-events:none;
+      opacity:0.95;
+    }
+
+    .content{
+      position:relative;
+      z-index:2;
+      max-width:66%;
+      min-width:220px;
+    }
+
+    h1{
+      margin:0 0 6px 0;
+      font-size:1.8rem;
+      line-height:1.05;
+    }
+
+    .card{
+      display:block;
+      border-radius:8px;
+      background:var(--muted);
+      padding:12px 14px;
+      color:var(--text);
+      text-decoration:none;
+      font-weight:600;
+      box-shadow: 0 2px 6px rgba(10,20,40,0.04);
+      transition:transform .12s ease, box-shadow .12s ease;
+    }
+    .card:hover{ transform:translateY(-3px); box-shadow:0 8px 26px rgba(10,20,40,0.08); }
+
+    .meta{
+      margin-top:12px;
+      font-size:0.95rem;
+      color:#374151;
+    }
+
+    .actions{
+      margin-top:12px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:10px 14px;
+      background:#1f6feb;
+      color:#fff;
+      text-decoration:none;
+      border-radius:6px;
+      font-weight:600;
+      text-align:center;
+    }
+    .btn.secondary{
+      background:transparent;
+      color:#1f2937;
+      border:1px solid rgba(0,0,0,0.06);
+    }
+
+    footer{
+      margin-top:18px;
+      text-align:center;
+      color:#5b646f;
+      font-size:0.9rem;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width:900px){
+      .hero{ width:55%; background-size:cover; opacity:0.8; }
+      .content{ max-width:100%; }
+    }
+    @media (max-width:560px){
+      main{ padding:18px; min-height:260px; }
+      .hero{ display:none; } /* hide decorative image on small screens if it gets in the way */
+      h1{ font-size:1.4rem; }
+      .card{ padding:10px; font-size:0.98rem; }
+      .btn{ padding:10px 12px; font-size:0.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>bettingraja - Offline mirror</header>
+
+    <main>
+      <div class="hero" aria-hidden="true"></div>
+
+      <div class="content" role="main" aria-labelledby="site-title">
+        <h1 id="site-title">bettingraja</h1>
+
+        <a class="card" href="./www.bettingraja.com/m/home.html">
+          bettingraja - প্রতি রেফারের জন্য 300 বোনাস, প্রথম জমা বোনাস 47% পর্যন্ত
+        </a>
+
+        <div class="meta">
+          Redirecting to the local home file in 5 seconds. If nothing happens, click the button below.
+        </div>
+
+        <div class="actions" aria-hidden="false">
+          <a class="btn" href="./www.bettingraja.com/m/home.html">Open local home</a>
+          <a class="btn secondary" href="./www.1777bet00.com/m/home.html">Open original mirror (if present)</a>
+        </div>
+      </div>
+    </main>
+
+    <footer>&copy; bettingraja</footer>
+  </div>
+
+</body>
+</html>
